@@ -1054,17 +1054,6 @@ INT_PTR CALLBACK PhpProcessModulesDlgProc(
                     {
                         if (selectedItem->Id == PH_MODULE_FLAGS_LOAD_MODULE_OPTION)
                         {
-                            if (PhGetIntegerSetting(SETTING_ENABLE_WARNINGS) && !PhShowConfirmMessage(
-                                hwndDlg,
-                                L"load",
-                                L"a module",
-                                L"Some programs may restrict access or ban your account when loading modules into the process.",
-                                FALSE
-                                ))
-                            {
-                                break;
-                            }
-
                             PhReferenceObject(processItem);
                             PhUiLoadDllProcess(hwndDlg, processItem);
                             PhDereferenceObject(processItem);

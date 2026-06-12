@@ -880,6 +880,7 @@
 #define ID_TOOLS_COM_LAUNCH_PERMISSIONS 40317
 #define ID_TOOLS_COM_LAUNCH_RESTRICTIONS 40318
 #define ID_TOOLS_INFORMER               40319
+#define ID_MISCELLANEOUS_LOADMODULE     40320
 #define IDDYNAMIC                       50000
 #define IDPLUGINS                       55000
 
@@ -888,7 +889,7 @@
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        275
-#define _APS_NEXT_COMMAND_VALUE         40320
+#define _APS_NEXT_COMMAND_VALUE         40321
 #define _APS_NEXT_CONTROL_VALUE         1419
 #define _APS_NEXT_SYMED_VALUE           170
 #endif

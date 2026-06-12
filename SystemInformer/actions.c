@@ -3854,6 +3854,29 @@ BOOLEAN PhUiLoadDllProcess(
     PVOID fileDialog;
     PPH_STRING fileName;
 
+    if (PhGetIntegerSetting(SETTING_ENABLE_WARNINGS) && PhGetIntegerSetting(SETTING_ENABLE_WARNINGS_LOADMODULE))
+    {
+        BOOLEAN checked = FALSE;
+
+        if (PhShowMessageOneTime2(
+            WindowHandle,
+            TD_YES_BUTTON | TD_NO_BUTTON,
+            TD_WARNING_ICON,
+            L"Do you want to load a module into the process?",
+            &checked,
+            L"Some programs may restrict access or ban your account when loading modules into the process."
+            ) != IDYES)
+        {
+            if (checked)
+                PhSetIntegerSetting(SETTING_ENABLE_WARNINGS_LOADMODULE, FALSE);
+
+            return FALSE;
+        }
+
+        if (checked)
+            PhSetIntegerSetting(SETTING_ENABLE_WARNINGS_LOADMODULE, FALSE);
+    }
+
     fileDialog = PhCreateOpenFileDialog();
     PhSetFileDialogOptions(fileDialog, PH_FILEDIALOG_DONTADDTORECENT);
     PhSetFileDialogFilter(fileDialog, filters, RTL_NUMBER_OF(filters));

@@ -285,6 +285,7 @@ EXT ULONG PhCsProcessMonitorCacheLimit;
 #define SETTING_ENABLE_UPDATE_DEFAULT_FIRMWARE_BOOT_ENTRY           L"EnableUpdateDefaultFirmwareBootEntry"
 #define SETTING_ENABLE_VERSION_SUPPORT                              L"EnableVersionSupport"
 #define SETTING_ENABLE_WARNINGS                                     L"EnableWarnings"
+#define SETTING_ENABLE_WARNINGS_LOADMODULE                          L"EnableWarningsLoadModule"
 #define SETTING_ENABLE_WARNINGS_RUNAS                               L"EnableWarningsRunas"
 #define SETTING_ENABLE_WINDOW_TEXT                                  L"EnableWindowText"
 #define SETTING_ENVIRONMENT_TREE_LIST_COLUMNS                       L"EnvironmentTreeListColumns"
